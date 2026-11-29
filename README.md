@@ -1,6 +1,6 @@
 # TripNova — AI-Powered Travel Planner & Itinerary Generator
 
-TripNova is a full-stack, AI-driven travel planning platform that turns trip preferences into realistic, budget-aligned, day-by-day itineraries in **Indian Rupees (₹ INR)**. Built with **React + Vite + Tailwind CSS** on the frontend and **Python FastAPI** on the backend, TripNova grounds Large Language Model generation (**Groq** with **Google Gemini** failover) in real-time hotel pricing, flight estimates, web search, and weather forecasts, paired with a context-aware AI travel assistant and automated HTML email delivery.
+- TripNova is a full-stack, AI-driven travel planning platform that turns trip preferences into realistic, budget-aligned, day-by-day itineraries in **Indian Rupees (₹ INR)**. Built with **React + Vite + Tailwind CSS** on the frontend and **Python FastAPI** on the backend, TripNova grounds Large Language Model generation (**Groq** with **Google Gemini** failover) in real-time hotel pricing, flight estimates, web search, and weather forecasts, paired with a context-aware AI travel assistant and automated HTML email delivery.
 
 - **Live Frontend (Vercel):** [https://trip-nova-three.vercel.app](https://trip-nova-three.vercel.app)
 - **Live Backend API (Render):** [https://tripnova-ys23.onrender.com](https://tripnova-ys23.onrender.com)
