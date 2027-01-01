@@ -3,7 +3,6 @@ from typing import Any
 import motor.motor_asyncio
 from ..core.config import settings
 
-
 class Mongo:
     def __init__(self) -> None:
         self.client: motor.motor_asyncio.AsyncIOMotorClient | None = None # type: ignore
