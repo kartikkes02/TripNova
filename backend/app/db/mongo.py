@@ -42,4 +42,3 @@ class Mongo:
 
 
 mongo = Mongo()
-
