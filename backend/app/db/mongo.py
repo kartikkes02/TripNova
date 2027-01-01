@@ -40,5 +40,4 @@ class Mongo:
         # If your AI returns hotels without location as GeoJSON, this is still safe.
         await self.collection("itineraries").create_index([("hotels.location", "2dsphere")], background=True)
 
-
 mongo = Mongo()
